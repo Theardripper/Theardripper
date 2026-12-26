@@ -11,6 +11,8 @@
 
 🌟 **Java Backend Developer | Spring Boot | Cloud Computing (AWS)**
 
+#### 🎓 Bacharel em Engenharia da Computação | Estudante de Engenharia de Software
+
 ---
 
 ## 🌎 About Me
